@@ -1,0 +1,32 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.egg-info/
+
+# === Java ===
+target/
+*.class
+*.jar
+*.war
+data/
+
+# === Vue / Node ===
+node_modules/
+dist/
+.vite/
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === 日志 ===
+*.log

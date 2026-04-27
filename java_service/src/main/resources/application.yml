@@ -1,0 +1,26 @@
+server:
+  port: 8081
+
+spring:
+  # ---------- H2 数据库配置（文件模式，数据持久化） ----------
+  datasource:
+    url: jdbc:h2:file:./data/personcounter;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true          # 访问 http://localhost:8080/h2-console 可查看数据库
+      path: /h2-console
+  # ---------- JPA 配置 ----------
+  jpa:
+    hibernate:
+      ddl-auto: update        # 自动根据实体类建表
+    show-sql: false
+    database-platform: org.hibernate.dialect.H2Dialect
+    defer-datasource-initialization: true
+
+# ---------- Python 检测服务地址 ----------
+python:
+  api:
+    base-url: http://localhost:5000/api

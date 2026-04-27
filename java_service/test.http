@@ -1,0 +1,10 @@
+### 1. 公开接口 - 当前在馆人数
+GET http://localhost:8080/api/public/current-count
+
+### 2. 管理员登录
+POST http://localhost:8080/api/admin/login
+Content-Type: application/json
+{"username": "admin", "password": "admin123"}
+
+### 3. 仪表盘（需先登录）
+GET http://localhost:8080/api/admin/dashboard
